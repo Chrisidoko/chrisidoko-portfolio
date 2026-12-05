@@ -123,11 +123,11 @@ export default function Home() {
         </section>
 
         <p className="mt-10 max-w-2xl text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-          Chris is full-stack developer with a keen interest in digital product
-          design. Just like you do too, Chris likes when a digital product has
-          great taste in it visual appeal and technical execution. He brings a
-          diverse backgroud in cross-cultural collaboration and community
-          Governance.
+          Chris is a full-stack developer with a keen interest in digital
+          product design. Like you, Chris loves a digital product that shows
+          great taste in both its visual appeal and its technical execution.
+          He brings a diverse background in cross-cultural collaboration and
+          community governance.
         </p>
 
         {/* Stack */}

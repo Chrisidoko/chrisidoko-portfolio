@@ -6,6 +6,8 @@ import type { MDXContent } from "mdx/types";
  * never pull MDX into their bundle.
  */
 export const postContent: Record<string, () => Promise<{ default: MDXContent }>> = {
+  "inspire-to-act-2025": () =>
+    import("@/content/blog/inspire-to-act-2025/index.mdx"),
   "gombe-revenue-platform": () =>
     import("@/content/blog/gombe-revenue-platform/index.mdx"),
   "ncair-assistive-eyewear": () =>

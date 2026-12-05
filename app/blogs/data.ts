@@ -19,6 +19,14 @@ export type Post = {
 
 const allPosts: Post[] = [
   {
+    slug: "inspire-to-act-2025",
+    title: "Inspire to Act 2025: Learning to Campaign with ActionAid Nigeria",
+    summary:
+      "Three days at ActionAid Nigeria's youth learning exchange: peer learning with youth activist groups, the Motion campaign for good governance and an end to hunger, and playing Kwame Nkrumah.",
+    date: "2026-12-05",
+    tags: ["Youth activism", "Campaigning", "Community"],
+  },
+  {
     slug: "gombe-revenue-platform",
     title: "Building Gombe State's Revenue Platform for Private Higher Institutions",
     summary:

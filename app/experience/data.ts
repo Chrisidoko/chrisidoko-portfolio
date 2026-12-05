@@ -73,7 +73,7 @@ export const experiences: Experience[] = [
     role: "Graduate Engineering Intern",
     period: "2024 – 2025",
     summary:
-      "As a Graduate Engineering Intern, I built capacities in research, python development, data science and Embedded systems - applying these experiences to real-world projects.",
+      "As a Graduate Engineering Intern, I built skills in research, Python development, data science and embedded systems, and applied them to real-world projects.",
     details: [
       "The National Centre for Artificial Intelligence and Robotics (NCAIR) is one of NITDA’s special purpose vehicles created to promote research and development on emerging technologies and their practical application in areas of Nigerian national interest.",
     ],
@@ -83,7 +83,7 @@ export const experiences: Experience[] = [
     ],
     highlights: [
       "2 projects deployed in the NITDA Innovation Lab",
-      "Gained Certifications in Mutltple Emerging Technologies (AI, IoT, Embedded Systems)",
+      "Gained certifications in multiple emerging technologies (AI, IoT, embedded systems)",
     ],
     logo: "/company/nitda.png",
     invertOnDark: true,
