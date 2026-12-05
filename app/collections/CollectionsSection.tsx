@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { display } from "../fonts";
+import { posts } from "../blogs/data";
+import { projects } from "../projects/data";
 
 /* ---------- Data (placeholder copy: edit freely) ---------- */
 
@@ -25,7 +27,7 @@ const collections: Collection[] = [
     href: "/blogs",
     title: "Blogs",
     description: "Notes on design, code, and building in public.",
-    meta: "12 posts",
+    meta: `${posts.length} posts`,
     icons: ["pen", "book"],
     // previews: ["/collections/blog-1.png", "/collections/blog-2.png", "/collections/blog-3.png"],
   },
@@ -34,7 +36,7 @@ const collections: Collection[] = [
     title: "Projects",
     description:
       "Things I've built, from small experiments to full products with a backend.",
-    meta: "8 builds",
+    meta: `${projects.length} builds`,
     icons: ["code", "layers"],
     previews: [
       "/collections/kaduna.png",
