@@ -4,9 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { display, mono } from "./fonts";
 import ExperienceSection from "./experience/ExperienceSection";
-import CollectionsSection from "./collections/CollectionsSection";
-import VideoSection from "./video/VideoSection";
-import Footer from "./footer/Footer";
+import CollectionsSection from "./collections/CollectionsSection";import Footer from "./footer/Footer";
 
 type Mode = "minimal" | "creative";
 
@@ -160,7 +158,6 @@ export default function Home() {
 
         <ExperienceSection />
         <CollectionsSection />
-        <VideoSection />
         {/* More sections go below */}
 
         {/* More sections go below */}

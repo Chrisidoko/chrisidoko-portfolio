@@ -36,6 +36,8 @@ const reels: Video[] = [
   },
 ];
 
+export const videoCount = 1 + reels.length;
+
 function Player({ video }: { video: Video }) {
   return (
     <div
@@ -73,22 +75,15 @@ function Caption({ video }: { video: Video }) {
   );
 }
 
-export default function VideoSection() {
+export default function VideoGallery() {
   return (
-    <section className="mt-32" aria-labelledby="video-heading">
-      <h2
-        id="video-heading"
-        className={`${mono.className} text-sm tracking-[0.2em] text-zinc-500`}
-      >
-        VIDEO &amp; MOTION
-      </h2>
-
-      <div className="mt-6">
+    <div className="mt-12">
+      <div>
         <Player video={featured} />
         <Caption video={featured} />
       </div>
 
-      <ul className="mt-12 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 md:max-w-2xl">
+      <ul className="mt-14 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 md:max-w-2xl">
         {reels.map((video) => (
           <li key={video.id} className="mx-auto w-full max-w-[300px] sm:mx-0">
             <Player video={video} />
@@ -96,6 +91,6 @@ export default function VideoSection() {
           </li>
         ))}
       </ul>
-    </section>
+    </div>
   );
 }

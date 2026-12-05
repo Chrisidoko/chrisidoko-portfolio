@@ -3,10 +3,11 @@ import Link from "next/link";
 import { display } from "../fonts";
 import { posts } from "../blogs/data";
 import { projects } from "../projects/data";
+import { videoCount } from "../videos/VideoGallery";
 
 /* ---------- Data (placeholder copy: edit freely) ---------- */
 
-type IconName = "pen" | "book" | "code" | "layers";
+type IconName = "pen" | "book" | "code" | "layers" | "play" | "film";
 
 type Collection = {
   href: string;
@@ -44,6 +45,19 @@ const collections: Collection[] = [
       "/collections/neroo.png",
     ],
   },
+  {
+    href: "/videos",
+    title: "Video & Motion",
+    description:
+      "Community films and explainer reels I produced, designed and animated.",
+    meta: `${videoCount} videos`,
+    icons: ["play", "film"],
+    previews: [
+      "/collections/video-fedora.jpg",
+      "/collections/video-fees.jpg",
+      "/collections/video-dues.jpg",
+    ],
+  },
 ];
 
 /* ---------- Icons ---------- */
@@ -56,6 +70,16 @@ const iconPaths: Record<IconName, string[]> = {
   ],
   code: ["m16 18 6-6-6-6", "m8 6-6 6 6 6"],
   layers: ["m12 2 10 5-10 5L2 7l10-5z", "m2 17 10 5 10-5", "m2 12 10 5 10-5"],
+  play: ["M6 4l14 8-14 8V4z"],
+  film: [
+    "M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z",
+    "M7 3v18",
+    "M17 3v18",
+    "M3 8h4",
+    "M3 16h4",
+    "M17 8h4",
+    "M17 16h4",
+  ],
 };
 
 function Icon({ name }: { name: IconName }) {
@@ -139,10 +163,10 @@ export default function CollectionsSection() {
   return (
     <section className="mt-32" aria-labelledby="collections-heading">
       <h2 id="collections-heading" className="sr-only">
-        Blogs and projects
+        Blogs, projects and videos
       </h2>
 
-      <ul className="grid items-start gap-x-8 gap-y-12 md:grid-cols-2">
+      <ul className="grid items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
         {collections.map((c) => (
           <li key={c.href}>
             <Link
