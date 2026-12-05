@@ -166,7 +166,7 @@ export default function CollectionsSection() {
         Blogs, projects and videos
       </h2>
 
-      <ul className="grid items-start gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid items-start gap-x-8 gap-y-12 md:grid-cols-2">
         {collections.map((c) => (
           <li key={c.href}>
             <Link
