@@ -22,7 +22,7 @@ const reels: Video[] = [
     id: "RzGWredFHdw",
     title: "Collecting dues from your WhatsApp or Telegram groups?",
     description:
-      "Explainer reel showing group organisers how Neroo collects dues from their members.",
+      "Explainer reel showing group organisers how Neroo collects dues from their members. Designed and animated by me in Motion Studio, my code-driven motion-graphics toolkit.",
     meta: "Short-form video · Neroo",
     vertical: true,
   },
@@ -30,7 +30,7 @@ const reels: Video[] = [
     id: "Mkp6zU09iS4",
     title: "What does it cost to use Neroo?",
     description:
-      "Explainer reel breaking down Neroo's fees in plain language.",
+      "Explainer reel breaking down Neroo's fees in plain language. Designed and animated by me in Motion Studio.",
     meta: "Short-form video · Neroo",
     vertical: true,
   },
